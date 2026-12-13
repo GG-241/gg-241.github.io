@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["382V78AW95.com.luckypenny.app"],
+        "components": [
+          { "/": "/SmartPenny-Website/c", "comment": "Lucky Penny QR and shared links" },
+          { "/": "/SmartPenny-Website/c/*", "comment": "Lucky Penny QR and shared links" }
+        ]
+      }
+    ]
+  }
+}
